@@ -7,7 +7,7 @@ interface NavBarProps {
 
 const PAGES: { key: Page; label: string }[] = [
   { key: 'home', label: 'Home' },
-  { key: 'how-to-use', label: 'How to Use' },
+  { key: 'how-to-use', label: 'About' },
 ];
 
 /** Top navigation bar with underline-style tab links. */

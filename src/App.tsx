@@ -3,7 +3,7 @@ import './index.css';
 import NavBar from './layout/NavBar';
 import Footer from './layout/Footer';
 import HomePage from './pages/HomePage';
-import HowToUsePage from './pages/HowToUsePage';
+import AboutPage from './pages/AboutPage';
 
 type Page = 'home' | 'how-to-use';
 
@@ -19,7 +19,7 @@ export default function App() {
       <NavBar currentPage={currentPage} onNavigate={setCurrentPage} />
 
       {currentPage === 'home' && <HomePage />}
-      {currentPage === 'how-to-use' && <HowToUsePage />}
+      {currentPage === 'how-to-use' && <AboutPage />}
 
       <Footer />
     </div>
