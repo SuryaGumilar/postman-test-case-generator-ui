@@ -26,7 +26,7 @@ export default function SubmitButton({
     ? null
     : isError
       ? 'Try Again'
-      : 'Generate Collection';
+      : 'Generate Test Cases';
 
   return (
     <div className="flex gap-3 mt-6">
@@ -63,7 +63,7 @@ export default function SubmitButton({
           ) : (
             <>
               <span>⚡</span>
-              Generate Collection
+              Generate Test Cases
             </>
           )}
         </button>

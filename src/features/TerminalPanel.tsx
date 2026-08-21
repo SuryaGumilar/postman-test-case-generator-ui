@@ -6,13 +6,14 @@ import ProgressBar from '../components/ProgressBar';
 interface TerminalPanelProps {
   logs: StatusEvent[];
   isGenerating: boolean;
+  jobId?: string | null;
 }
 
 /**
  * Mac-style terminal window that streams real-time pipeline events.
  * Auto-scrolls to the bottom as new log lines arrive.
  */
-export default function TerminalPanel({ logs, isGenerating }: TerminalPanelProps) {
+export default function TerminalPanel({ logs, isGenerating, jobId }: TerminalPanelProps) {
   const terminalRef = useRef<HTMLDivElement>(null);
 
   // Keep the log tail always visible
@@ -35,7 +36,12 @@ export default function TerminalPanel({ logs, isGenerating }: TerminalPanelProps
         <span className="dot dot-red" />
         <span className="dot dot-amber" />
         <span className="dot dot-green" />
-        <span className="text-xs text-slate-600 ml-2 font-mono">pipeline.log</span>
+        <span className="text-xs text-slate-600 ml-2 font-mono">log</span>
+        {jobId && (
+          <span className="text-xs text-slate-500 font-mono ml-2">
+            · Job ID: <code className="text-slate-400">{jobId}</code>
+          </span>
+        )}
         {isGenerating && (
           <span className="ml-auto flex items-center gap-1.5 text-xs text-brand-400">
             <span className="spinner" style={{ width: 12, height: 12, borderWidth: 2 }} />

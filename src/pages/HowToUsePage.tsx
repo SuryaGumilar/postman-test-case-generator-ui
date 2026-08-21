@@ -21,8 +21,8 @@ const STEPS: Step[] = [
   {
     step: 3,
     icon: '⚡',
-    title: 'Click "Generate Collection"',
-    desc: 'Hit the Generate Collection button. The app will submit your spec to the backend pipeline and immediately start processing it.',
+    title: 'Click "Generate Test Cases"',
+    desc: 'Hit the Generate Test Cases button. The app will submit your spec to the backend pipeline and immediately start processing it.',
   },
   {
     step: 4,

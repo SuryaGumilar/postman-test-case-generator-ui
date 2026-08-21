@@ -1,5 +1,4 @@
 interface DownloadCardProps {
-  jobId: string;
   onDownload: () => void;
 }
 
@@ -7,7 +6,7 @@ interface DownloadCardProps {
  * Success card shown when the generation pipeline completes.
  * Displays a celebration message and a prominent download button.
  */
-export default function DownloadCard({ jobId, onDownload }: DownloadCardProps) {
+export default function DownloadCard({ onDownload }: DownloadCardProps) {
   return (
     <section
       id="download-section"
@@ -18,7 +17,7 @@ export default function DownloadCard({ jobId, onDownload }: DownloadCardProps) {
       <div className="text-center mb-6">
         <div className="text-5xl mb-3">🎉</div>
         <h2 className="text-slate-600 font-bold text-xl mb-2">
-          Your collection is ready!
+          Process Complete!
         </h2>
         <p className="text-slate-600 text-sm">
           Download the ZIP archive containing your Postman Collection +
@@ -36,9 +35,7 @@ export default function DownloadCard({ jobId, onDownload }: DownloadCardProps) {
         Download ZIP Archive
       </button>
 
-      <p className="text-center text-slate-600 text-xs mt-4">
-        Job ID: <code className="text-slate-500 font-mono">{jobId}</code>
-      </p>
+
     </section>
   );
 }

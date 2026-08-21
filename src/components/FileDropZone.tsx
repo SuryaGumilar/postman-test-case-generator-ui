@@ -66,7 +66,7 @@ export default function FileDropZone({ selectedFile, onFileChange }: FileDropZon
         <div>
           <div className="text-3xl mb-3">☁️</div>
           <div className="text-slate-600 font-medium text-sm mb-1">
-            Drop your OpenAPI spec here
+            Drop your OpenAPI v3 spec here
           </div>
           <div className="text-slate-600 text-xs">
             or click to browse &nbsp;·&nbsp; .json, .yaml, .yml

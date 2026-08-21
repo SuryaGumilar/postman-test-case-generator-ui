@@ -49,7 +49,7 @@ export default function GeneratorForm({
     >
       {/* Card header */}
       <div className="flex items-center justify-between mb-6">
-        <h2 className="text-slate-600 font-semibold text-lg">Generate Collection</h2>
+        <h2 className="text-slate-600 font-semibold text-lg">Generator</h2>
         <StatusBadge status={status} />
       </div>
 

@@ -41,7 +41,7 @@ export default function HomePage() {
           <span className="text-slate-600">Postman Test Cases Generator</span>
         </h1>
         <p className="text-slate-600 text-base md:text-lg">
-          Convert your OpenAPI spec to Postman Collection containing tests script &amp;
+          Convert your OpenAPI v3 spec to Postman Collection containing tests script &amp;
           Postman Environment to test your API.
         </p>
       </header>
@@ -64,12 +64,12 @@ export default function HomePage() {
 
       {/* Live terminal (shown once any log arrives or while generating) */}
       {showTerminal && (
-        <TerminalPanel logs={progressLogs} isGenerating={isGenerating} />
+        <TerminalPanel logs={progressLogs} isGenerating={isGenerating} jobId={jobId} />
       )}
 
       {/* Download card (shown after successful completion) */}
       {isComplete && jobId && (
-        <DownloadCard jobId={jobId} onDownload={handleDownload} />
+        <DownloadCard onDownload={handleDownload} />
       )}
     </>
   );
