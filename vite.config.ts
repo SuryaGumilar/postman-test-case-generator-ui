@@ -8,12 +8,32 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
+
+  // ── Local dev ────────────────────────────────────────────────────
   server: {
     port: 5173,
     proxy: {
+      // In dev, proxy /api/* to the Railway backend to avoid CORS.
+      // In production, Vercel rewrites handle this (see vercel.json).
       '/api': {
-        target: 'potsman-test-case-generator-production.up.railway.app',
+        target: 'https://potsman-test-case-generator-production.up.railway.app',
         changeOrigin: true,
+      },
+    },
+  },
+
+  // ── Production build ─────────────────────────────────────────────
+  build: {
+    outDir: 'dist',
+    sourcemap: false,
+    rollupOptions: {
+      output: {
+        // Split vendor chunks for better long-term caching
+        manualChunks(id) {
+          if (id.includes('node_modules/react') || id.includes('node_modules/react-dom')) {
+            return 'react';
+          }
+        },
       },
     },
   },
