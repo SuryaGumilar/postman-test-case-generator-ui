@@ -12,7 +12,7 @@ export default defineConfig({
     port: 5173,
     proxy: {
       '/api': {
-        target: 'http://127.0.0.1:8000',
+        target: 'potsman-test-case-generator-production.up.railway.app',
         changeOrigin: true,
       },
     },
