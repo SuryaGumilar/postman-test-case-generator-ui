@@ -30,14 +30,14 @@ const LIMITATIONS: Limitation[] = [
     desc: 'Only local #/… JSON-pointer $ref references are resolved. External file references (e.g. ./schemas/user.yaml) are not supported and will cause the endpoint to be skipped.',
   },
   {
-    icon: '⏳',
-    title: '1 Hour Job Result Retention',
-    desc: 'Completed/failed jobs are deleted after 1 hour. After that, the download link expires and the job can no longer be retrieved.',
+    icon: '🌐',
+    title: 'Target API must be RESTful',
+    desc: 'The tool is designed for RESTful APIs only. Non-REST architectures (e.g. GraphQL, gRPC, SOAP) are not supported.',
   },
   {
-    icon: '🧪',
-    title: 'AI Test Quality',
-    desc: 'Generated test scripts are AI-produced — up to 3 retry attempts are made per endpoint on validation failure. Endpoints where all retries fail are skipped (not in the output collection).',
+    icon: '🎯',
+    title: 'Payload Body, Path & Query Parameters Only',
+    desc: 'Generated test cases only target the payload body, path parameters, and query parameters. Other input locations such as headers or cookies are not covered.',
   },
 ];
 
